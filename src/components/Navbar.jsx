@@ -15,7 +15,7 @@ function Navbar() {
     <>
     <div className='flex-center'>
         <div className='w-3/4 ' >
-            <ul className='flex justify-around'>
+            <ul className='flex-center gap-10'>
                 {navItems.map(items=>(<li key={items.label} className='capitalize text-lg p-2'><NavLink className={({ isActive }) =>
               isActive ? "text-amber-300" : "text-white"}
  to={items.path}  >{items.label}</NavLink></li>))}
