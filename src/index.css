@@ -1,0 +1,23 @@
+@import "tailwindcss";
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #080c16;
+  color: white;
+}
+
+@layer utilities{
+  .flex-center{
+    @apply flex flex-row justify-center items-center;
+  }
+}
